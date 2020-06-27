@@ -1,8 +1,3 @@
 A poem
-A 
-A
-A
-A
-A
-A
-A
+A story
+A most famous books
